@@ -195,7 +195,27 @@
                 height: 34px !important;
             }
             
+            /* その他の人数の「対戦順」の基本の高さ */
             .match-list-column table th, .match-list-column table td { height: 32px !important; font-size: 14px !important; }
+            
+            /* ==========================================
+               ★ 10人・11人・12人の「対戦順」の個別高さ設定
+               ========================================== */
+            .page[data-n="10"] .match-list-column table th, 
+            .page[data-n="10"] .match-list-column table td {
+                height: 45px !important; /* ← 10人の高さをここを変更 */
+            }
+
+            .page[data-n="11"] .match-list-column table th, 
+            .page[data-n="11"] .match-list-column table td {
+                height: 45px !important; /* ← 11人の高さをここを変更 */
+            }
+
+            .page[data-n="12"] .match-list-column table th, 
+            .page[data-n="12"] .match-list-column table td {
+                height: 40px !important; /* ← 12人の高さをここを変更 */
+            }
+
             .match-list-column td:first-child { font-size: 12px !important; width: 30px !important; }
             .match-list-column .match-num-col { width: 30px !important; }
             
