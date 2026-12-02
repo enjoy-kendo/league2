@@ -180,6 +180,7 @@
         .page table { border-collapse: collapse; width: 100%; table-layout: fixed; }
         .page th, .page td { border: 1px solid #aaa; text-align: center; position: relative; }
         .page th { background: #eee; }
+        .page td:not(.diagonal-line) { background: #ffffff; }
 
         /* 対戦順表の「赤」「白」などのヘッダーを細字にする設定 */
         .match-list-column th { font-weight: normal; }
@@ -332,6 +333,7 @@
             }
 
             .page table th { background-color: #eee !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .page table td:not(.diagonal-line) { background-color: #ffffff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
             .page table { border-collapse: separate !important; border-spacing: 0 !important; border-left: 1px solid #333; border-top: 1px solid #333; width: 100% !important; }
 
             .print-only { display: table-cell !important; width: 20px !important; font-size: 8px !important; padding: 0 !important; }
