@@ -190,7 +190,7 @@
 
         .name-header { overflow-wrap: break-word; word-break: break-all; line-height: 1.1; overflow: hidden; font-weight: normal; }
 
-        /* 入力した名前は画面・印刷ともに太字 */
+        /* 対戦表の名前は画面・印刷ともに太字 */
         .player-name { font-weight: bold !important; }
 
         .diagonal-line { background: #eee; background-image: linear-gradient(to top right, transparent 49%, #666 50%, #666 51%, transparent 52%); }
@@ -556,7 +556,7 @@ Cさん"></textarea>
             for (let c = 0; c < printCols; c++) {
                 html += `<div class="match-list-column ${printColClass}"><table><tr><th class="match-num-col"></th><th>赤</th><th>白</th></tr>`;
                 const colMatches = matches.slice(c * matchesPerCol, (c + 1) * matchesPerCol);
-                colMatches.forEach(m => html += `<tr><td>${m.num}</td><td class="player-name">${m.p1}</td><td class="player-name">${m.p2}</td></tr>`);
+                colMatches.forEach(m => html += `<tr><td>${m.num}</td><td>${m.p1}</td><td>${m.p2}</td></tr>`);
                 html += `</table></div>`;
             }
 
