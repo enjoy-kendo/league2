@@ -112,6 +112,23 @@
             box-shadow: none;
         }
 
+        /* 「2ページに分けて印刷」ボタン：文字を小さく＆1ページ印刷と同じ緑系の薄い色 */
+        .no-print button.btn-2pages-sub {
+            font-size: 0.74rem;
+            padding: 6px 10px;
+            font-weight: 600;
+        }
+
+        .no-print button.btn-2pages-sub:not(:disabled) {
+            background-color: #8fd19e;
+            color: #14532d;
+        }
+
+        .no-print button.btn-2pages-sub:hover:not(:disabled) {
+            background-color: #74c287;
+            box-shadow: 0 2px 6px rgba(40, 167, 69, 0.22);
+        }
+
         /* フォーム切替ボタンのスタイル（対戦順テーブルのすぐ左下） */
         .toggle-form-btn {
             background-color: #343a40;
@@ -412,7 +429,7 @@ Cさん"></textarea>
         <button onclick="generate()">表を作成</button>
         <div style="margin-top: 5px;">
             <button id="printBtn" onclick="printOnePage()" disabled>1ページにまとめて印刷</button>
-            <button id="print2PagesBtn" onclick="printTwoPages()" disabled>2ページに分けて印刷</button>
+            <button id="print2PagesBtn" class="btn-2pages-sub" onclick="printTwoPages()" disabled>2ページに分けて印刷</button>
         </div>
     </div>
 
@@ -527,7 +544,7 @@ Cさん"></textarea>
             btn1.disabled = false;
             btn1.style.backgroundColor = '#28a745';
             btn2.disabled = false;
-            btn2.style.backgroundColor = '#17a2b8';
+            btn2.style.backgroundColor = '#8fd19e';
         }
 
         function printOnePage() {
