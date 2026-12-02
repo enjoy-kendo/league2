@@ -126,21 +126,23 @@
             margin-bottom: 0 !important;
         }
 
-        /* 「2ページに分けて印刷」ボタン：文字を小さく＆1ページ印刷と同じ緑系の薄い色 */
+        /* 「2ページに分けて印刷」ボタン：文字サイズ・太さ・色を「1ページに印刷」ボタンと同じにし、背景色だけ灰色 */
         .no-print button.btn-2pages-sub {
-            font-size: 0.74rem;
-            padding: 6px 10px;
+            font-size: 0.88rem;
+            padding: 8px 14px;
             font-weight: 600;
+            color: #ffffff;
         }
 
         .no-print button.btn-2pages-sub:not(:disabled) {
-            background-color: #8fd19e;
-            color: #14532d;
+            background-color: #9ca3af;
+            color: #ffffff;
         }
 
         .no-print button.btn-2pages-sub:hover:not(:disabled) {
-            background-color: #74c287;
-            box-shadow: 0 2px 6px rgba(40, 167, 69, 0.22);
+            background-color: #6b7280;
+            color: #ffffff;
+            box-shadow: 0 2px 6px rgba(107, 114, 128, 0.22);
         }
 
         /* フォーム切替ボタンのスタイル（対戦順テーブルのすぐ左下） */
@@ -558,7 +560,7 @@ Cさん"></textarea>
             btn1.disabled = false;
             btn1.style.backgroundColor = '#28a745';
             btn2.disabled = false;
-            btn2.style.backgroundColor = '#8fd19e';
+            btn2.style.backgroundColor = '#9ca3af';
         }
 
         function printOnePage() {
